@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prasoon1180.github.io/ExamHub/sitemap.xml

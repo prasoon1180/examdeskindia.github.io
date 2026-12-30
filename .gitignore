@@ -1,0 +1,8 @@
+# Local Python updater & note artifacts (keep off public GitHub Pages)
+.portal_backups/
+monitor_state.json
+official_check_report.json
+server link.txt
+__pycache__/
+*.tmp
+*.bak
